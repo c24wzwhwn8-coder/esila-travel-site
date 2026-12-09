@@ -6,8 +6,8 @@
     { "source": "/en/", "destination": "/", "permanent": true }
   ],
   "rewrites": [
-    { "source": "/arac-kirala", "destination": "/1-yukle/arac-kirala/index.html" },
-    { "source": "/arac-kirala/", "destination": "/1-yukle/arac-kirala/index.html" },
+    { "source": "/arac-kirala", "destination": "/arac-kirala.html" },
+    { "source": "/arac-kirala/", "destination": "/arac-kirala.html" },
     { "source": "/arac-kirala/a/:f", "destination": "/1-yukle/arac-kirala/a/:f" },
     { "source": "/arac-kirala/b/:f", "destination": "/2-yukle/arac-kirala/b/:f" },
     { "source": "/arac-kirala/c/:f", "destination": "/3-yukle/arac-kirala/c/:f" }
