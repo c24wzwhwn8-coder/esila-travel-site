@@ -147,6 +147,7 @@ img{max-width:100%;display:block}a{text-decoration:none;color:inherit;cursor:poi
 .vupload{display:block;border:1.5px dashed var(--line);border-radius:14px;padding:18px;cursor:pointer;margin-bottom:6px}.vupload:hover{border-color:var(--orange)}
 .vupload-in{display:flex;align-items:center;gap:14px}.vu-ic{width:44px;height:44px;border-radius:12px;background:var(--bg2);display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--orange);font-weight:800}.vu-t{font-size:14px;font-weight:700}.vu-s{font-size:12px;color:var(--soft);word-break:break-all}
 .vagree{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--muted);margin:14px 0;cursor:pointer}.vagree input{margin-top:2px;flex-shrink:0}
+.vinfo{margin:0 0 26px}.vcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.vcard{background:linear-gradient(160deg,#FFF4EC,#FDE9DC);border:1px solid #F6D3BD;border-radius:16px;padding:16px}.vcard .vt{font-size:13px;font-weight:700;color:var(--ink)}.vcard .vp{font-size:32px;font-weight:800;color:var(--orange);line-height:1.1;margin:8px 0 6px}.vcard .vp small{font-size:14px;font-weight:700;margin-left:3px}.vcard .vc{font-size:12px;color:var(--muted)}.vcard .vc b{color:var(--ink)}.vchips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}.vchip{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;font-weight:600;background:#fff}.vchip b{color:var(--orange);font-size:14px;text-align:right}.vchip.warn{background:#FFF8E6;border-color:#F3D98B}.vchip.warn b{color:#B45309}.vdocs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}.vbox{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fff;font-size:13px;line-height:1.7}.vbox h3{font-size:15px;font-weight:800;margin-bottom:6px}.vbox ul{margin:0;padding-left:18px}.vbox.blue{background:#F0F6FF;border-color:#C7DCF7}@media(max-width:800px){.vcards{grid-template-columns:repeat(2,minmax(0,1fr))}.vchips,.vdocs{grid-template-columns:1fr}}
 .visa-rules{background:#F0F6FF;border:1px solid #C7DCF7;border-radius:12px;padding:12px 14px;margin-top:14px;font-size:11.5px;color:#33506B;line-height:1.7}
 .hs-sel,.hs-date{border:none;background:none;font-family:'Poppins',sans-serif;font-size:15px;font-weight:600;color:var(--ink);outline:none;cursor:pointer}.hs-date{flex:1.2;padding-left:2px;color:var(--ink)}
 .hs-input{flex:1;border:none;outline:none;font-family:'Poppins',sans-serif;font-size:15px;font-weight:600;color:var(--ink);background:none;min-width:0}
@@ -663,7 +664,7 @@ function viewTerms(){
    ["1. Genel","Bu web sitesi ET Travel FZ-LLC (Esila Travel Dubai) tarafından işletilmektedir. Siteyi kullanarak veya rezervasyon yaparak aşağıdaki şartları kabul etmiş olursunuz. Şirket, RAKEZ (Ras Al Khaimah Ekonomik Bölgesi) lisansı 17005913 ile faaliyet gösterir."],
    ["2. Rezervasyon ve Ödeme","Tüm fiyatlar kişi başıdır ve aksi belirtilmedikçe seçilen tarih ve pakete göre belirlenir. Rezervasyonunuz, ödemeniz onaylandıktan sonra kesinleşir. Bazı biletler tedarikçi onayına tabidir; onaylanmadığı durumda ödemeniz iade edilir."],
    ["3. Biletler ve Turlar","Bilet ve tur fiyatları güncel kapı (perakende) fiyatları esas alınarak belirlenir. Etkinlik saatleri, uygunluk ve iptal koşulları ilgili tedarikçinin kurallarına tabidir. Satın alınan biletlerin geçerlilik tarihlerine dikkat ediniz."],
-   ["4. Vize Hizmeti","Vize başvuruları için verdiğiniz belgelerin (pasaport, fotoğraf, uçak bileti, otel rezervasyonu) doğru ve pasaportla birebir aynı olması gerekir. Yanlış bilgi vize reddine yol açabilir. Vize ücretleri, başvuru reddedilse dahi iade edilmez. Vize onay süresi genellikle 24–72 saattir."],
+   ["4. Vize Hizmeti","Vize başvuruları için verdiğiniz belgelerin (pasaport, fotoğraf, uçak bileti, otel rezervasyonu) doğru ve pasaportla birebir aynı olması gerekir. Yanlış bilgi vize reddine yol açabilir. Vize ücretleri, başvuru reddedilse dahi iade edilmez. Normal vize 5 güne kadar, jet vize 8 saatte çıkar. Çocuklu başvurular en az 2 hafta önceden yapılmalıdır."],
    ["5. İptal ve İade","Bilet ve tur iptal koşulları tedarikçiye göre değişir; iptal talepleri WhatsApp üzerinden iletilmelidir. Vize ücretleri iade edilmez. Onaylanmayan rezervasyonların ücreti tam olarak iade edilir."],
    ["6. Sorumluluk","Şirket, hava koşulları, tedarikçi kaynaklı değişiklikler veya mücbir sebeplerden doğan aksaklıklardan sorumlu tutulamaz. Hizmet, seçilen tedarikçi ve resmi kurumların kural ve koşulları çerçevesinde sunulur."],
    ["7. İletişim","Sorularınız için WhatsApp (+971 55 589 4604) veya info@esilatraveldubai.com üzerinden bize ulaşabilirsiniz."]
@@ -671,7 +672,7 @@ function viewTerms(){
    ["1. General","This website is operated by ET Travel FZ-LLC (Esila Travel Dubai). By using the site or making a booking you accept the terms below. The company operates under RAKEZ (Ras Al Khaimah Economic Zone) licence 17005913."],
    ["2. Booking & Payment","All prices are per person and, unless stated otherwise, depend on the selected date and package. Your booking is confirmed once your payment is approved. Some tickets are subject to supplier confirmation; if not confirmed, your payment is refunded."],
    ["3. Tickets & Tours","Ticket and tour prices are based on current gate (retail) prices. Event times, availability and cancellation terms follow the relevant supplier's rules. Please note the validity dates of purchased tickets."],
-   ["4. Visa Service","For visa applications, the documents you provide (passport, photo, flight ticket, hotel booking) must be accurate and match your passport exactly. Incorrect information may cause a visa rejection. Visa fees are non-refundable even if the application is rejected. Processing usually takes 24–72 hours."],
+   ["4. Visa Service","For visa applications, the documents you provide (passport, photo, flight ticket, hotel booking) must be accurate and match your passport exactly. Incorrect information may cause a visa rejection. Visa fees are non-refundable even if the application is rejected. Standard visas take up to 5 days, express visas 8 hours. Applications with children should be made at least 2 weeks in advance."],
    ["5. Cancellation & Refund","Ticket and tour cancellation terms vary by supplier; cancellation requests must be sent via WhatsApp. Visa fees are non-refundable. Unconfirmed bookings are refunded in full."],
    ["6. Liability","The company is not liable for disruptions arising from weather, supplier-side changes or force majeure. Services are provided within the rules and conditions of the chosen supplier and official authorities."],
    ["7. Contact","For questions, reach us on WhatsApp (+971 55 589 4604) or info@esilatraveldubai.com."]
@@ -697,13 +698,27 @@ function viewPrivacy(){
   ];
   return docPage(L?"Gizlilik Politikası":"Privacy Policy",b);
 }
+function visaInfo(L){
+  var cards=VISA.map(function(v){return '<div class="vcard"><div class="vt">'+v[lang]+'</div><div class="vp">'+v.u+'<small>USD</small></div><div class="vc">'+(L?"Çocuk (18 yaş altı): ":"Child (under 18): ")+'<b>'+v.cu+' USD</b></div></div>';}).join('');
+  var chips='<div class="vchip"><span>'+(L?"Normal vize":"Standard visa")+'</span><b>'+(L?"5 güne kadar":"Up to 5 days")+'</b></div>'+
+    '<div class="vchip"><span>'+(L?"Jet vize":"Express visa")+'</span><b>'+(L?"8 saatte":"In 8 hours")+'</b></div>'+
+    '<div class="vchip warn"><span>'+(L?"Çocuklu başvuru":"With children")+'</span><b>'+(L?"En az 2 hafta önceden başvurun":"Apply at least 2 weeks ahead")+'</b></div>';
+  var docs='<div class="vbox"><h3>'+(L?"Gerekli belgeler":"Required documents")+'</h3><ul>'+
+    (L?'<li>Pasaportun ön sayfası (en az 6 ay geçerli)</li><li>Vesikalık fotoğraf (beyaz fon)</li><li>Gidiş-dönüş uçak bileti ve otel rezervasyonu</li><li>Bilet ya da otel yoksa vize için rezervasyonu biz hazırlarız (<b>20 USD</b>)</li>'
+      :'<li>Passport front page (valid at least 6 months)</li><li>Passport photo (white background)</li><li>Return flight ticket and hotel booking</li><li>No ticket or hotel? We prepare the booking for the visa (<b>20 USD</b>)</li>')+'</ul></div>'+
+    '<div class="vbox blue"><h3>'+(L?"Vize kuralları":"Visa rules")+'</h3><ul>'+
+    (L?'<li>Vize çıktıktan sonra <b>58 gün</b> içinde giriş yapılmalı</li><li>30 / 60 günlük süre <b>giriş gününde</b> başlar</li><li>Vize ücretleri reddedilse dahi <b>iade edilmez</b></li>'
+      :'<li>Entry within <b>58 days</b> of issue</li><li>The 30 / 60 days start <b>on entry day</b></li><li>Fees are <b>non-refundable</b>, even if rejected</li>')+'</ul></div>';
+  return '<div class="vinfo"><div class="vcards">'+cards+'</div><div class="vchips">'+chips+'</div><div class="vdocs">'+docs+'</div></div>';
+}
 function viewVisa(){
   var L=lang=="tr";
   var typeOpts=VISA.map(function(v,i){return '<option value="'+i+'">'+v[lang]+' · '+(L?"Yetişkin ":"Adult ")+vUSD(v.u)+' · '+(L?"Çocuk ":"Child ")+vUSD(v.cu)+'</option>';}).join('');
   var rules='<div class="visa-rules"><b style="color:#1D4ED8">'+(L?"Vize kuralları:":"Visa rules:")+'</b><br>'+
-    (L?'• Vize çıktıktan sonra <b>58 gün</b> içinde giriş yapılmalı, yoksa iptal olur.<br>• Süre (30/60 gün) <b>giriş gününde</b> başlar.<br>• İşlem süresi: <b>24–72 saat</b>.<br>• Ücretler <b>iade edilmez</b> (reddedilse dahi).':'• Entry within <b>58 days</b> of issue.<br>• Duration starts <b>on entry day</b>.<br>• Processing: <b>24–72h</b>.<br>• Fees <b>non-refundable</b>.')+'</div>';
+    (L?'• Vize çıktıktan sonra <b>58 gün</b> içinde giriş yapılmalı, yoksa iptal olur.<br>• Süre (30/60 gün) <b>giriş gününde</b> başlar.<br>• İşlem süresi: normal vize <b>5 güne kadar</b>, jet vize <b>8 saatte</b>.<br>• Ücretler <b>iade edilmez</b> (reddedilse dahi).':'• Entry within <b>58 days</b> of issue.<br>• Duration starts <b>on entry day</b>.<br>• Processing: standard <b>up to 5 days</b>, express <b>8 hours</b>.<br>• Fees <b>non-refundable</b>.')+'</div>';
   return '<div class="wrap"><div class="crumb"><a onclick="go(\'\')">'+t('home')+'</a><span class="sep">›</span>'+t('visaTitle')+'</div>'+
    '<h1 class="p-title">'+t('visaTitle')+'</h1><p style="color:var(--muted);max-width:640px;margin-bottom:22px">'+t('visaSub')+'</p>'+
+   visaInfo(L)+
    '<div class="p-layout"><div>'+
      vField(t('fullName')+' <span style="font-weight:500;color:var(--soft)">('+(L?"pasaporttaki gibi":"as in passport")+')</span>','<input class="bb-input" id="vname" placeholder="AHMET YILMAZ" style="text-transform:uppercase" oninput="this.value=this.value.toUpperCase()">')+
      '<div style="font-size:11px;color:#C2410C;font-weight:600;margin:-6px 0 2px">'+(L?"⚠️ Pasaporttaki yazımla birebir aynı olmalı. Yanlış yazım = vize reddi.":"⚠️ Must match passport exactly. Wrong spelling = rejection.")+'</div>'+
